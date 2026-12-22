@@ -1,11 +1,11 @@
 # Apple AI / Private Cloud Compute / 拓展中继
-DOMAIN-SUFFIX,apple-relay.apple.com,US
-DOMAIN-SUFFIX,apple-relay.cloudflare.com,US
-DOMAIN-SUFFIX,apple-relay.fastly-edge.com,US
-DOMAIN-SUFFIX,guzzoni.apple.com,US
-DOMAIN-SUFFIX,smoot.apple.com,US
-DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com,US
+DOMAIN-SUFFIX,apple-relay.apple.com
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,guzzoni.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
 
 # OpenAI 接口（用于内置生成式 AI 与助手）
-DOMAIN-SUFFIX,openai.com,US
-DOMAIN-SUFFIX,chatgpt.com,US
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
